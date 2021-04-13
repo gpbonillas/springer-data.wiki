@@ -173,7 +173,7 @@ El código fuente y la demás documentación del proyecto se encuentra alojada e
 * **LICENSE**: Archivo que contiene la declaración de la licencia usada para este proyecto. En este caso se ha usado la licencia MIT.
 * **README.md**: Archivo que contiene una breve descripción del proyecto.
 
-Con la finalidad de evitar los riesgos de aplicar web scraping al extraer los datos se han aplicado las siguientes buenas prácticas :
+Con la finalidad de evitar los riesgos de aplicar web scraping al extraer los datos se han aplicado las siguientes buenas prácticas:
 * Demoras en las consultas a la página, con unos cortos retrasos entre cada petición al servidor y, 
 * Gestión de valores nulos o no existentes se lo ha implementado.
 * Uso de headers personalizados en las peticiones al servidor. Principalmente se ha modificado la cabecera **_‘User-Agent’_**.
