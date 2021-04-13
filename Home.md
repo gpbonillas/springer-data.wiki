@@ -182,6 +182,12 @@ Con la finalidad de evitar los riesgos de aplicar web scraping al extraer los da
 
 El dataset ha sido publicado en el portal Zenodo, con una breve descripción. El DOI del dataset publicado es el siguiente: [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.4683793.svg)](https://doi.org/10.5281/zenodo.4683793)
 
+## Componentes del grupo
 
+| Contribuciones   | Firma  |
+|------------------|--------|
+| Investigación previa  | L.A.T.G., G.P.B.S. |
+| Redacción de las respuestas  | L.A.T.G., G.P.B.S. |
+| Desarrollo código  | L.A.T.G., G.P.B.S.  |
 
 
